@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>🌙 MINI BLOG</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      color: #333;
+    }
+    header {
+      background-color: #3b82f6;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      font-weight: bold;
+      font-size: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    main {
+      display: flex;
+      max-width: 900px;
+      margin: 30px auto;
+      gap: 30px;
+      padding: 0 20px;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      flex: 1;
+    }
+    h3 {
+      margin-top: 0;
+      color: #3b82f6;
+      border-bottom: 2px solid #3b82f6;
+      padding-bottom: 6px;
+    }
+    .user-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .user-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .user-circle {
+      width: 30px;
+      height: 30px;
+      background-color: #3b82f6;
+      color: white;
+      font-weight: bold;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+    .user-info {
+      display: flex;
+      align-items: center;
+      flex-grow: 1;
+    }
+    button.follow-btn {
+      background: none;
+      border: 1.5px solid #3b82f6;
+      color: #3b82f6;
+      border-radius: 20px;
+      padding: 5px 14px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    button.follow-btn:hover {
+      background-color: #3b82f6;
+      color: white;
+    }
+    select, textarea {
+      width: 100%;
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+      font-size: 1rem;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    textarea {
+      height: 80px;
+    }
+    button.post-btn {
+      margin-top: 10px;
+      background-color: #14b8a6;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button.post-btn:hover {
+      background-color: #0d8074;
+    }
+    .timeline {
+      margin-top: 20px;
+      border-top: 1px solid #3b82f6;
+      padding-top: 8px;
+      color: #555;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌙 MINI BLOG</header>
+
+  <main>
+    <section>
+      <h3>Users</h3>
+      <ul class="user-list">
+        <li>
+          <div class="user-info">
+            <div class="user-circle">A</div> Arun
+          </div>
+          <button class="follow-btn">Follow</button>
+        </li>
+        <li>
+          <div class="user-info">
+            <div class="user-circle">D</div> Divya
+          </div>
+          <button class="follow-btn">Follow</button>
+        </li>
+        <li>
+          <div class="user-info">
+            <div class="user-circle">S</div> Sanjay
+          </div>
+          <button class="follow-btn">Follow</button>
+        </li>
+        <li>
+          <div class="user-info">
+            <div class="user-circle">P</div> Priya
+          </div>
+          <button class="follow-btn">Follow</button>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Create a New Post</h3>
+      <form>
+        <select name="user">
+          <option value="Arun">Arun</option>
+          <option value="Divya">Divya</option>
+          <option value="Sanjay">Sanjay</option>
+          <option value="Priya">Priya</option>
+        </select>
+        <textarea placeholder="Write something..."></textarea>
+        <button type="submit" class="post-btn">Post</button>
+      </form>
+
+      <div class="timeline">Timeline</div>
+    </section>
+  </main>
+
+</body>
+</html>
